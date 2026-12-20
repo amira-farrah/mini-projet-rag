@@ -15,6 +15,8 @@ RAG app that answers questions about the date palm using only 4 pdfs (in the dat
 - index.py : embeddings + chroma
 - rag.py : retrieval + prompt + answer with groq
 - app.py : streamlit interface
+- agent.py : agentic rag, the llm uses a search tool (like TP3)
+- evaluate.py : 10 questions to compare normal rag and agent
 
 ## How to run
 ```
@@ -31,3 +33,4 @@ then :
 python index.py
 streamlit run app.py
 ```
+
